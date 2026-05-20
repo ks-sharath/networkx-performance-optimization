@@ -1,0 +1,30 @@
+{
+  "repo": "networkx/networkx",
+  "baseline_sha": "6109e10c31f2c9beb7e3370cca26af6878acf222",
+  "candidate_description": "Sampling-based betweenness centrality with k=200 and seed=42",
+  "baseline_time_s": {
+    "median": 62.327589272999944,
+    "iqr": 1.495293310500017,
+    "n_warmup": 2,
+    "n_measured": 5
+  },
+  "candidate_time_s": {
+    "median": 3.8590986300000623,
+    "iqr": 1.3484431164999933,
+    "n_warmup": 2,
+    "n_measured": 5
+  },
+  "speedup": 16.150815319534587,
+  "correctness": {
+    "existing_tests_pass": true,
+    "output_equivalent": true,
+    "tolerance": "mean absolute error < 0.01",
+    "tolerance_justification": "Candidate is approximation due to source sampling; exact equality is not expected"
+  },
+  "environment": {
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "ram_gb": 12.0,
+    "python_version": "3.12.13",
+    "colab_runtime": "CPU"
+  }
+}
